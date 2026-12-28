@@ -6,6 +6,15 @@
 
 A desktop application for managing Airbnb-style listings, bookings, reviews, and messages. Built with Java and JavaFX.
 
+## Tech stack
+
+- Language: Java 25
+- UI: JavaFX 25 (FXML, CSS)
+- Build: Apache Ant (NetBeans project)
+- Data storage: text files (users, listings, bookings, reviews, chat)
+- Optional database: MySQL (for admin features)
+- Libraries: MySQL Connector/J, Oracle JDBC, bcrypt, FontAwesomeFX
+
 ## Requirements
 
 - Java 25 (or Java 17/21 for better JavaFX compatibility)
@@ -63,6 +72,10 @@ Admin sign-in and the admin dashboard need a MySQL server. MySQL is not required
 - "JavaFX libraries not found": check that the JAR files are in the `lib` folder.
 - "Compilation failed": check that all source files are in `src/airbnbsystem/`.
 - Graphics pipeline errors: use the JavaFX SDK native libraries (the `run-local.bat` script does this).
+
+## GitHub topics (tags)
+
+`java` `javafx` `desktop-app` `airbnb` `mysql` `netbeans` `ant`
 
 ## License
 
