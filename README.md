@@ -1,3 +1,7 @@
+<img width="1614" height="975" alt="3D AirB User Dashboard Showcase" src="https://github.com/user-attachments/assets/0def9506-139b-46ea-b932-6c7a8b533b48" />
+
+
+
 # Airbnb System
 
 A desktop application for managing Airbnb-style listings, bookings, reviews, and messages. Built with Java and JavaFX.
