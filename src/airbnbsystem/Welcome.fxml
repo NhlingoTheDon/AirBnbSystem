@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Welcome Screen FXML - Entry Point Interface
+    
+    This FXML file defines the welcome screen interface for the Airbnb System application.
+    It provides the initial user interface where users can choose between accessing
+    the system as a regular user or as an administrator.
+    
+    Features:
+    - Airbnb branding with logo and title
+    - Role selection buttons (User/Admin)
+    - Window management controls (minimize/close)
+    - Responsive layout with CSS styling
+    
+    Controller: airbnbsystem.WelcomeController
+    Stylesheet: welcome.css
+-->
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<!-- Main container for the welcome screen -->
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="513.0" prefWidth="699.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="airbnbsystem.WelcomeController">
+   <children>
+      <!-- Main welcome form container with CSS styling -->
+      <AnchorPane fx:id="welcome_form" prefHeight="513.0" prefWidth="699.0" styleClass="welcome_form" stylesheets="@welcome.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <!-- Airbnb Branding Section -->
+            <!-- Logo using house emoji for visual appeal -->
+            <Label fx:id="airbnb_logo" layoutX="50.0" layoutY="50.0" styleClass="airbnb-logo" text="🏠">
+               <font>
+                  <Font name="Segoe UI Emoji" size="48.0" />
+               </font>
+            </Label>
+            <!-- Main application title -->
+            <Label fx:id="airbnb_title" layoutX="120.0" layoutY="60.0" styleClass="welcome-title" text="airbnb">
+               <font>
+                  <Font name="Segoe UI Black" size="36.0" />
+               </font>
+            </Label>
+            <!-- Subtitle providing user guidance -->
+            <Label fx:id="welcome_subtitle" layoutX="120.0" layoutY="100.0" styleClass="welcome-subtitle" text="Choose your role to continue">
+               <font>
+                  <Font name="Tahoma" size="16.0" />
+               </font>
+            </Label>
+            
+            <!-- Role Selection Buttons -->
+            <!-- Button to access user login/signup interface -->
+            <Button fx:id="userBtn" layoutX="300.0" layoutY="203.0" mnemonicParsing="false" onAction="#handleUserButtonAction" prefHeight="26.0" prefWidth="100.0" text="User" styleClass="user-login-btn" />
+            <!-- Button to access admin login interface -->
+            <Button fx:id="adminBtn" layoutX="300.0" layoutY="244.0" mnemonicParsing="false" onAction="#handleAdminButtonAction" prefHeight="26.0" prefWidth="100.0" text="Admin" styleClass="admin-login-btn" />
+            
+            <!-- Window Management Controls -->
+            <!-- Minimize button for the application window -->
+            <Button fx:id="welcome_minimize" layoutX="641.0" layoutY="14.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#handleMinimize" prefHeight="19.0" prefWidth="21.0" text="-" styleClass="welcome-minimize">
+               <font>
+                  <Font name="System Bold" size="10.0" />
+               </font>
+            </Button>
+            <!-- Close button for the application window -->
+            <Button fx:id="welcome_close" layoutX="663.0" layoutY="14.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#handleClose" prefHeight="19.0" prefWidth="21.0" text="x" styleClass="welcome-close">
+               <font>
+                  <Font name="System Bold" size="10.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

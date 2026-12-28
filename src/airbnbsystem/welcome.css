@@ -1,0 +1,81 @@
+/* Welcome Page Styling - Consistent with App Design System */
+
+.welcome_form{
+    -fx-background-color: #ff5a5f;
+    -fx-border-width: 2px;
+    -fx-border-color: #ff5a5f;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 0);
+}
+
+/* Airbnb Logo */
+.airbnb-logo{
+    -fx-font-size: 48px;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: 'Segoe UI Emoji';
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 3, 0, 0, 0);
+}
+
+/* Welcome Page Title */
+.welcome-title{
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: 'Segoe UI Black';
+}
+
+/* Welcome Page Subtitle */
+.welcome-subtitle{
+    -fx-font-size: 16px;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: 'Tahoma';
+}
+
+/* User Login Button */
+.user-login-btn{
+    -fx-background-color: #00a699;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+    -fx-font-family: 'Tahoma';
+}
+
+.user-login-btn:hover{
+    -fx-background-color: linear-gradient(to bottom right, #3862c2, #4284d0);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+/* Admin Login Button */
+.admin-login-btn{
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #ff5a5f;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+    -fx-font-family: 'Tahoma';
+}
+
+.admin-login-btn:hover{
+    -fx-background-color: linear-gradient(to bottom right, #D18B33, #FFD580);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+/* Close/Minimize Buttons */
+.welcome-close{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.welcome-close:hover{
+    -fx-background-color: #D3D3D3;
+}
+
+.welcome-minimize{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.welcome-minimize:hover{
+    -fx-background-color: #D3D3D3;
+}

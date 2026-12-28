@@ -1,0 +1,5 @@
+id,username,email,password
+1,nhlingos,Nhlingo@gmail.com,admin123
+2,keke,keke@gmail.com,admin123
+3,Antony,Antony@gmail.com,admin123
+4,NHL,nhleehee@gmail.com,01234567

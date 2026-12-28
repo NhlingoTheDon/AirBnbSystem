@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="airbnbsystem.AdmindashboardController">
+   <children>
+      <AnchorPane fx:id="main_form" layoutX="107.0" layoutY="14.0" prefHeight="700.0" prefWidth="1200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <AnchorPane layoutX="-1.0" layoutY="-1.0" prefHeight="71.0" prefWidth="1202.0" styleClass="top-form" stylesheets="@AdminDasboardDesign.css">
+               <children>
+                  <Button layoutX="1139.0" layoutY="10.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#minimize" text="-" />
+                  <Button layoutX="1163.0" layoutY="10.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#close" text="x" />
+                  <Label layoutX="54.0" layoutY="27.0" text="airbnb">
+                     <font>
+                        <Font name="Segoe UI Black" size="19.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutY="70.0" prefHeight="630.0" prefWidth="370.0" styleClass="nav-form" stylesheets="@AdminDasboardDesign.css">
+               <children>
+                  <Label layoutX="104.0" layoutY="19.0" text="Welcome Back!">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="username" layoutX="136.0" layoutY="61.0" text="Username">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="UsersBtn" layoutX="2.0" layoutY="147.0" mnemonicParsing="false" onAction="#switchFrom" prefHeight="75.0" prefWidth="367.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Users">
+                     <font>
+                        <Font size="32.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="ListingBtn" layoutX="2.0" layoutY="222.0" mnemonicParsing="false" onAction="#switchFrom" prefHeight="75.0" prefWidth="366.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Listings">
+                     <font>
+                        <Font size="26.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="TransactionsBtn" layoutX="2.0" layoutY="297.0" mnemonicParsing="false" onAction="#switchFrom" prefHeight="75.0" prefWidth="364.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Transactions">
+                     <font>
+                        <Font size="26.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="adminSignOutBtn" layoutX="2.0" layoutY="372.0" mnemonicParsing="false" onAction="#adminSignOut" prefHeight="75.0" prefWidth="364.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Sign Out">
+                     <font>
+                        <Font size="26.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="users_form" layoutX="375.0" layoutY="76.0" prefHeight="620.0" prefWidth="818.0">
+               <children>
+                  <AnchorPane prefHeight="370.0" prefWidth="808.0" stylesheets="@AdminDasboardDesign.css">
+                     <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                     <children>
+                        <TableView fx:id="viewUser_tableView" layoutX="17.0" layoutY="58.0" prefHeight="300.0" prefWidth="774.0" styleClass="viewUser_tableView" stylesheets="@AdminDasboardDesign.css">
+                          <columns>
+                            <TableColumn fx:id="id_viewUserTable" prefWidth="75.0" text="ID" />
+                            <TableColumn fx:id="username_viewUserTable" prefWidth="305.5999755859375" text="Username" />
+                              <TableColumn fx:id="email_viewUserTable" minWidth="1.5999755859375" prefWidth="392.79986572265625" text="Email Address" />
+                          </columns>
+                        </TableView>
+                        <TextField fx:id="adminSearchBar" layoutX="15.0" layoutY="22.0" prefHeight="26.0" prefWidth="174.0" promptText="Search" styleClass="search" stylesheets="@AdminDasboardDesign.css" />
+                     </children>
+                  </AnchorPane>
+                  <Button fx:id="deleteUserBtn" layoutX="552.0" layoutY="386.0" mnemonicParsing="false" onAction="#deleteUser" prefHeight="26.0" prefWidth="107.0" styleClass="deleteUserBtn" stylesheets="@AdminDasboardDesign.css" text="Delete User" />
+                  <Button fx:id="undo_deleteUserBtn" layoutX="669.0" layoutY="386.0" mnemonicParsing="false" onAction="#undoDeleteUser" prefHeight="37.0" prefWidth="121.0" styleClass="undo_deleteUserBtn" stylesheets="@AdminDasboardDesign.css" text="Undo Delete" />
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="Listings_form" layoutX="369.0" layoutY="72.0" prefHeight="626.0" prefWidth="831.0" visible="false">
+               <children>
+                  <AnchorPane layoutX="10.0" layoutY="7.0" prefHeight="614.0" prefWidth="306.0" stylesheets="@AdminDasboardDesign.css">
+                     <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                     <children>
+                        <Label layoutX="12.0" layoutY="62.0" text="Listing ID">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="13.0" layoutY="105.0" text="Host ID">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="13.0" layoutY="146.0" text="Property Type">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="13.0" layoutY="187.0" text="Status">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="13.0" layoutY="232.0" text="Date Created">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="listings_ListingID" layoutX="144.0" layoutY="61.0" stylesheets="@AdminDasboardDesign.css" />
+                        <Label layoutX="133.0" layoutY="65.0" text=":" />
+                        <Label layoutX="133.0" layoutY="107.0" text=":" />
+                        <Label layoutX="133.0" layoutY="147.0" text=":" />
+                        <Label layoutX="133.0" layoutY="191.0" text=":" />
+                        <Label layoutX="133.0" layoutY="235.0" text=":" />
+                        <Button fx:id="listings_UpdateBtn" layoutX="159.0" layoutY="429.0" mnemonicParsing="false" onAction="#addListingsUpdate" prefHeight="47.0" prefWidth="93.0" styleClass="deleteUserBtn" stylesheets="@AdminDasboardDesign.css" text="Update" />
+                        <Button fx:id="listings_ClearBtn" layoutX="53.0" layoutY="429.0" mnemonicParsing="false" onAction="#addListingReset" prefHeight="47.0" prefWidth="93.0" styleClass="undo_deleteUserBtn" stylesheets="@AdminDasboardDesign.css" text="Clear" />
+                        <Button fx:id="Listings_AddBtn" layoutX="53.0" layoutY="367.0" mnemonicParsing="false" onAction="#addListingAdd" prefHeight="47.0" prefWidth="93.0" styleClass="addBtn" stylesheets="@AdminDasboardDesign.css" text="Add" />
+                        <Button fx:id="Listings_DeleteBtn" layoutX="159.0" layoutY="367.0" mnemonicParsing="false" onAction="#addListingDelete" prefHeight="47.0" prefWidth="93.0" styleClass="updateBtn" stylesheets="@AdminDasboardDesign.css" text="Delete" />
+                        <TextField fx:id="listings_HostID" layoutX="144.0" layoutY="103.0" />
+                        <TextField fx:id="listings_PropertyType" layoutX="144.0" layoutY="143.0" />
+                        <TextField fx:id="listings_status" layoutX="144.0" layoutY="188.0" />
+                        <TextField fx:id="listings_DateCreated" layoutX="145.0" layoutY="231.0" />
+                        <TextField fx:id="Listings_search" layoutX="29.0" layoutY="15.0" prefHeight="26.0" prefWidth="174.0" promptText="Search" styleClass="search" stylesheets="@AdminDasboardDesign.css" />
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="325.0" layoutY="5.0" prefHeight="616.0" prefWidth="499.0" stylesheets="@AdminDasboardDesign.css">
+                     <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                     <children>
+                        <TableView fx:id="Listings_tableView" layoutX="29.0" layoutY="46.0" prefHeight="250.0" prefWidth="443.0">
+                          <columns>
+                            <TableColumn fx:id="Listings_col_ListingID" prefWidth="75.0" text="Listing ID" />
+                            <TableColumn fx:id="Listings_col_HostID" prefWidth="75.0" text="Host ID" />
+                              <TableColumn fx:id="Listings_col_PropertyType" prefWidth="98.66668701171875" text="Property Type" />
+                              <TableColumn fx:id="Listings_col_Status" prefWidth="71.199951171875" text="Status" />
+                              <TableColumn fx:id="Listings_col_DateCreated" prefWidth="119.99993896484375" text="Date Created" />
+                          </columns>
+                        </TableView>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="transactions_form" layoutX="371.0" layoutY="73.0" prefHeight="624.0" prefWidth="826.0" visible="false">
+               <children>
+                  <AnchorPane layoutX="6.0" layoutY="75.0" prefHeight="320.0" prefWidth="814.0" stylesheets="@AdminDasboardDesign.css">
+                     <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                  </AnchorPane>
+                  <TableView fx:id="transactions_tableView" layoutX="11.0" layoutY="89.0" prefHeight="295.0" prefWidth="805.0" stylesheets="@AdminDasboardDesign.css">
+                    <columns>
+                      <TableColumn fx:id="transactions_col_TransactionsID" prefWidth="92.26663208007812" text="Transaction ID" />
+                      <TableColumn fx:id="transactions_col_UserID" prefWidth="58.133392333984375" text="User ID" />
+                        <TableColumn fx:id="transactions_col_HostID" prefWidth="75.0" text="Host ID" />
+                        <TableColumn fx:id="transactions_col_Amount" prefWidth="73.86669921875" text="Amount" />
+                        <TableColumn fx:id="transactions_col_PaymentMethod" prefWidth="136.5333251953125" text="Payment Method" />
+                        <TableColumn fx:id="transactions_col_CID" prefWidth="114.13336181640625" text="Check-in Date" />
+                        <TableColumn fx:id="transactions_col_COD" prefWidth="111.46661376953125" text="Check-out Date" />
+                        <TableColumn fx:id="transactions_col_RefundAmount" prefWidth="140.7999267578125" text="Refund Amount" />
+                    </columns>
+                  </TableView>
+                  <AnchorPane fx:id="navBar" layoutX="5.0" layoutY="10.0" prefHeight="56.0" prefWidth="815.0" stylesheets="@AdminDasboardDesign.css">
+                     <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                     <children>
+                        <TextField fx:id="Listings_search" layoutX="610.0" layoutY="17.0" promptText="Search" styleClass="search">
+                           <stylesheets>
+                              <URL value="@AdminDasboardDesign.css" />
+                              <URL value="@designLogin.css" />
+                           </stylesheets>
+                        </TextField>
+                        <ComboBox fx:id="transactions_comboBox" layoutX="17.0" layoutY="14.0" prefWidth="150.0" promptText="All Transactions" />
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

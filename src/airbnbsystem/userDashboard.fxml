@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="airbnbsystem.userDashController">
+   <children>
+      <BorderPane layoutX="199.0" layoutY="33.0" prefHeight="700.0" prefWidth="1200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <top>
+            <AnchorPane prefHeight="52.0" prefWidth="1200.0" styleClass="top-form" stylesheets="@AdminDasboardDesign.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Button fx:id="dashboard_close" layoutX="1155.0" layoutY="14.0" mnemonicParsing="false" onAction="#handleClose" prefHeight="23.0" prefWidth="12.0" stylesheets="@designLogin.css" text="X">
+                     <font>
+                        <Font name="Segoe UI Black" size="9.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="dashboard_minimize" layoutX="1132.0" layoutY="14.0" mnemonicParsing="false" onAction="#handleMinimize" prefHeight="23.0" prefWidth="19.0" stylesheets="@designLogin.css" text="-">
+                     <font>
+                        <Font name="Segoe UI Bold" size="9.0" />
+                     </font>
+                  </Button>
+                  <Label layoutX="62.0" layoutY="18.0" text="AirB">
+                     <font>
+                        <Font name="Segoe UI Black" size="20.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+         </top>
+         <left>
+            <AnchorPane prefHeight="648.0" prefWidth="242.0" styleClass="nav-form" stylesheets="@AdminDasboardDesign.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="welcomeLabel" layoutX="64.0" layoutY="81.0" text="Welcome Back!">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="Nav_Username" layoutX="83.0" layoutY="114.0" prefHeight="31.0" prefWidth="96.0" stylesheets="@AdminDasboardDesign.css" text="User">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="NavBookingsBtn" layoutX="1.0" layoutY="265.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="50.0" prefWidth="246.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Bookings" />
+                  <Button fx:id="NavReviewsBtn" layoutX="1.0" layoutY="327.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="50.0" prefWidth="246.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Reviews" />
+                  <Button fx:id="NavChatBtn" layoutX="1.0" layoutY="387.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="50.0" prefWidth="246.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Chat" />
+                  <Button fx:id="NavHostBtn" layoutX="1.0" layoutY="447.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="50.0" prefWidth="246.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Host" />
+                  <Button fx:id="SignOutBtn" layoutX="58.0" layoutY="583.0" mnemonicParsing="false" onAction="#signOut" prefHeight="44.0" prefWidth="135.0" stylesheets="@AdminDasboardDesign.css" text="Sign Out">
+                     <styleClass>
+                        <String fx:value="nav-btn" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                  </Button>
+                  <Button fx:id="NavHomeBtn" layoutX="1.0" layoutY="207.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="50.0" prefWidth="246.0" styleClass="nav-btn" stylesheets="@AdminDasboardDesign.css" text="Home" />
+               </children>
+            </AnchorPane>
+         </left>
+         <center>
+            <AnchorPane fx:id="host_form" prefHeight="200.0" prefWidth="200.0" visible="false" BorderPane.alignment="CENTER">
+               <children>
+                  <AnchorPane layoutX="-0.8" layoutY="-0.8" prefHeight="647.0" prefWidth="955.0" AnchorPane.bottomAnchor="3.0" AnchorPane.leftAnchor="-1.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="-1.0">
+                     <children>
+                        <AnchorPane layoutX="10.0" layoutY="10.0" prefHeight="627.0" prefWidth="322.0" stylesheets="@AdminDasboardDesign.css">
+                           <styleClass>
+                              <String fx:value="white-bg" />
+                              <String fx:value="shadow" />
+                           </styleClass>
+                           <children>
+                              <AnchorPane layoutX="9.0" layoutY="9.0" prefHeight="194.0" prefWidth="302.0" stylesheets="@AdminDasboardDesign.css">
+                                 <styleClass>
+                                    <String fx:value="white-bg" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                                 <children>
+                                    <ImageView fx:id="imageView" fitHeight="183.0" fitWidth="291.0" layoutX="6.0" layoutY="3.0" pickOnBounds="true" preserveRatio="true" />
+                                 </children>
+                              </AnchorPane>
+                              <Button fx:id="importButton" layoutX="129.0" layoutY="216.0" mnemonicParsing="false" onAction="#handleImport" styleClass="addBtn" stylesheets="@userDashboardDesign.css" text="Import" />
+                              <Label layoutX="25.0" layoutY="272.0" text="Host ID">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="hostIdField" layoutX="140.0" layoutY="269.0" prefHeight="12.0" prefWidth="166.0" styleClass="add-textfield" stylesheets="@userDashboardDesign.css" />
+                              <Label layoutX="25.0" layoutY="317.0" text="Property Type">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="propertyTypeField" layoutX="140.0" layoutY="314.0" prefHeight="26.0" prefWidth="165.0" styleClass="add-textfield" stylesheets="@userDashboardDesign.css" />
+                              <Label layoutX="25.0" layoutY="363.0" text="Price">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="priceField" layoutX="140.0" layoutY="360.0" prefHeight="26.0" prefWidth="165.0" styleClass="add-textfield" stylesheets="@userDashboardDesign.css" />
+                              <Label layoutX="26.0" layoutY="409.0" text="Guests">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="guestsField" layoutX="141.0" layoutY="406.0" prefHeight="26.0" prefWidth="165.0" styleClass="add-textfield" stylesheets="@userDashboardDesign.css" />
+                              <Label layoutX="26.0" layoutY="455.0" text="Availability">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="availabilityField" layoutX="141.0" layoutY="452.0" prefHeight="26.0" prefWidth="165.0" styleClass="add-textfield" stylesheets="@userDashboardDesign.css" />
+                              <Button fx:id="insertBtn" layoutX="79.0" layoutY="527.0" mnemonicParsing="false" onAction="#handleInsert" prefHeight="30.0" prefWidth="74.0" styleClass="insert-btn" stylesheets="@userDashboardDesign.css" text="Insert" />
+                              <Button fx:id="clearBtn" layoutX="80.0" layoutY="568.0" mnemonicParsing="false" onAction="#handleClear" prefHeight="30.0" prefWidth="74.0" styleClass="clear-btn" stylesheets="@userDashboardDesign.css" text="Clear" />
+                              <Button fx:id="updateBtn" layoutX="160.0" layoutY="527.0" mnemonicParsing="false" onAction="#handleUpdate" prefHeight="30.0" prefWidth="74.0" styleClass="update-btn" stylesheets="@userDashboardDesign.css" text="Update" />
+                              <Button fx:id="deleteBtn" layoutX="160.0" layoutY="568.0" mnemonicParsing="false" onAction="#handleDelete" prefHeight="30.0" prefWidth="74.0" styleClass="delete-btn" stylesheets="@userDashboardDesign.css" text="Delete" />
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="350.0" layoutY="8.0" prefHeight="631.0" prefWidth="594.0" stylesheets="@AdminDasboardDesign.css">
+                           <styleClass>
+                              <String fx:value="white-bg" />
+                              <String fx:value="shadow" />
+                           </styleClass>
+                           <children>
+                              <ScrollPane layoutX="12.0" layoutY="68.0" prefHeight="455.0" prefWidth="573.0" fitToWidth="true" fitToHeight="true">
+                                <content>
+                                  <TableView fx:id="tableView" prefHeight="455.0" prefWidth="573.0" styleClass="table-column" stylesheets="@userDashboardDesign.css">
+                                    <columns>
+                                      <TableColumn fx:id="hostIdCol" prefWidth="75.0" text="Host ID" />
+                                      <TableColumn fx:id="propertyTypeCol" prefWidth="97.5999755859375" text="Property Type" />
+                                        <TableColumn fx:id="priceCol" prefWidth="199.199951171875" text="Price" />
+                                        <TableColumn fx:id="guestsCol" prefWidth="62.4000244140625" text="Guests" />
+                                        <TableColumn fx:id="availabilityCol" prefWidth="138.4000244140625" text="Availability" />
+                                    </columns>
+                                  </TableView>
+                                </content>
+                              </ScrollPane>
+                              <TextField fx:id="searchField" layoutX="14.0" layoutY="18.0" prefHeight="32.0" prefWidth="239.0" promptText="Search" styleClass="search-textfield" stylesheets="@userDashboardDesign.css" />
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
+         </center>
+      </BorderPane>
+      <AnchorPane fx:id="Booking_form" layoutX="249.0" layoutY="51.0" prefHeight="646.0" prefWidth="955.0">
+         <children>
+            <AnchorPane layoutX="5.0" layoutY="9.0" prefHeight="252.0" prefWidth="935.0" styleClass="white-bg">
+               <stylesheets>
+                  <URL value="@userDashboardDesign.css" />
+                  <URL value="@AdminDasboardDesign.css" />
+               </stylesheets>
+               <children>
+                  <AnchorPane layoutX="-1.0" layoutY="-4.0" prefHeight="258.0" prefWidth="282.0" styleClass="info-card" stylesheets="@userDashboardDesign.css">
+                     <children>
+                        <Label layoutX="30.0" layoutY="32.0" text="Property Type" />
+                        <Label fx:id="booking_propertyTypeLabel" layoutX="141.0" layoutY="32.0" prefHeight="18.0" prefWidth="118.0" styleClass="label-info" stylesheets="@userDashboardDesign.css" />
+                        <Label layoutX="30.0" layoutY="61.0" text="Location" />
+                        <Label fx:id="booking_locationLabel" layoutX="141.0" layoutY="61.0" prefHeight="22.0" prefWidth="118.0" styleClass="label-info" stylesheets="@userDashboardDesign.css" />
+                        <Label layoutX="30.0" layoutY="94.0" text="Listing ID" />
+                        <Label fx:id="booking_listingLabel" layoutX="141.0" layoutY="94.0" prefHeight="22.0" prefWidth="117.0" styleClass="label-info" stylesheets="@userDashboardDesign.css" />
+                        <Button fx:id="booking_selectPlaceBtn" layoutX="115.0" layoutY="206.0" mnemonicParsing="false" onAction="#handleSelectPlace" styleClass="insert-btn" stylesheets="@userDashboardDesign.css" text="Select Place" />
+                     </children>
+                  </AnchorPane>
+                  <ScrollPane layoutX="287.0" prefHeight="253.0" prefWidth="644.0" fitToWidth="true" fitToHeight="true">
+                    <content>
+                      <TableView fx:id="Bookings_tableView" prefHeight="253.0" prefWidth="644.0">
+                        <columns>
+                          <TableColumn fx:id="Bookings_propertyTypeCol" prefWidth="149.06658935546875" text="Property Type" />
+                          <TableColumn fx:id="Bookings_priceCol" prefWidth="239.73345947265625" text="Price" />
+                            <TableColumn fx:id="Bookings_locationCol" prefWidth="252.80010986328125" text="Location" />
+                        </columns>
+                      </TableView>
+                    </content>
+                  </ScrollPane>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="7.0" layoutY="300.0" prefHeight="340.0" prefWidth="934.0">
+               <stylesheets>
+                  <URL value="@userDashboardDesign.css" />
+                  <URL value="@AdminDasboardDesign.css" />
+               </stylesheets>
+               <styleClass>
+                  <String fx:value="white-bg" />
+                  <String fx:value="shadow" />
+               </styleClass>
+               <children>
+                  <AnchorPane layoutX="-1.0" prefHeight="340.0" prefWidth="284.0" styleClass="info-card" stylesheets="@userDashboardDesign.css">
+                     <children>
+                        <AnchorPane layoutX="7.0" layoutY="4.0" prefHeight="183.0" prefWidth="269.0" stylesheets="@AdminDasboardDesign.css">
+                           <children>
+                              <ImageView fx:id="Bookings_imageview" fitHeight="162.0" fitWidth="248.0" layoutX="12.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true" />
+                           </children>
+                           <styleClass>
+                              <String fx:value="white-bg" />
+                              <String fx:value="shadow" />
+                           </styleClass>
+                        </AnchorPane>
+                        <Label layoutX="113.0" layoutY="201.0" text="Label">
+                           <font>
+                              <Font size="24.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="119.0" layoutY="241.0" text="Label">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                  <Label layoutX="308.0" layoutY="17.0" text="Booking Form">
+                     <font>
+                        <Font size="23.0" />
+                     </font>
+                  </Label>
+                  <Spinner fx:id="Bookings_spinner" layoutX="593.0" layoutY="177.0" prefHeight="26.0" prefWidth="69.0" />
+                  <Label layoutX="425.0" layoutY="249.0" text="Total:">
+                     <font>
+                        <Font size="23.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="booking_bookBtn" layoutX="731.0" layoutY="297.0" mnemonicParsing="false" onAction="#handleBook" styleClass="book-btn" stylesheets="@userDashboardDesign.css" text="Book" />
+                  <Button fx:id="receiptBtn" layoutX="789.0" layoutY="297.0" mnemonicParsing="false" onAction="#handleReceipt" prefHeight="26.0" prefWidth="69.0" styleClass="receipt-btn" stylesheets="@userDashboardDesign.css" text="Receipt" />
+                  <Button fx:id="booking_clearBtn" layoutX="335.0" layoutY="298.0" mnemonicParsing="false" onAction="#handleBookingClear" styleClass="clear-btn" stylesheets="@userDashboardDesign.css" text="Clear" />
+                  <Label layoutX="423.0" layoutY="83.0" text="Check-in Date:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="Bookings_CheckInDateTextField" layoutX="593.0" layoutY="84.0" />
+                  <Label layoutX="423.0" layoutY="131.0" text="Check-out Date">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="Bookings_CheckOutDateTextField" layoutX="593.0" layoutY="132.0" />
+                  <Label layoutX="424.0" layoutY="181.0" text="Guests">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="booking_TotalLabel" layoutX="486.0" layoutY="254.0" prefHeight="22.0" prefWidth="117.0" styleClass="label-info" stylesheets="@userDashboardDesign.css" />
+               </children>
+            </AnchorPane>
+            
+            <!-- Booking History Table - Commented out for now -->
+            <!--
+            <AnchorPane layoutX="7.0" layoutY="650.0" prefHeight="200.0" prefWidth="934.0">
+               <stylesheets>
+                  <URL value="@userDashboardDesign.css" />
+                  <URL value="@AdminDasboardDesign.css" />
+               </stylesheets>
+               <styleClass>
+                  <String fx:value="white-bg" />
+                  <String fx:value="shadow" />
+               </styleClass>
+               <children>
+                  <Label layoutX="10.0" layoutY="10.0" text="Booking History">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <ScrollPane layoutX="10.0" layoutY="40.0" prefHeight="150.0" prefWidth="914.0" fitToWidth="true" fitToHeight="true">
+                    <content>
+                      <TableView fx:id="bookingsHistoryTable" prefHeight="150.0" prefWidth="914.0">
+                        <columns>
+                          <TableColumn fx:id="bookingListingIdCol" prefWidth="100.0" text="Listing ID" />
+                          <TableColumn fx:id="bookingCheckInCol" prefWidth="120.0" text="Check-In" />
+                          <TableColumn fx:id="bookingCheckOutCol" prefWidth="120.0" text="Check-Out" />
+                          <TableColumn fx:id="bookingGuestsCol" prefWidth="80.0" text="Guests" />
+                          <TableColumn fx:id="bookingTotalCol" prefWidth="100.0" text="Total" />
+                        </columns>
+                      </TableView>
+                    </content>
+                  </ScrollPane>
+               </children>
+            </AnchorPane>
+            -->
+         </children>
+      </AnchorPane>
+      
+      <!-- Reviews Form -->
+      <AnchorPane fx:id="Reviews_form" layoutX="249.0" layoutY="51.0" prefHeight="646.0" prefWidth="955.0" visible="false">
+         <children>
+            <AnchorPane layoutX="5.0" layoutY="9.0" prefHeight="627.0" prefWidth="945.0" styleClass="white-bg" stylesheets="@userDashboardDesign.css">
+               <children>
+                  <Label layoutX="20.0" layoutY="20.0" text="Reviews">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  
+                  <!-- Tab Buttons -->
+                  <Button fx:id="latestReviewsBtn" layoutX="20.0" layoutY="70.0" mnemonicParsing="false" onAction="#switchReviewTab" prefHeight="35.0" prefWidth="120.0" styleClass="nav-btn" stylesheets="@userDashboardDesign.css" text="Latest" />
+                  <Button fx:id="recentReviewsBtn" layoutX="150.0" layoutY="70.0" mnemonicParsing="false" onAction="#switchReviewTab" prefHeight="35.0" prefWidth="120.0" styleClass="nav-btn" stylesheets="@userDashboardDesign.css" text="30 Days" />
+                  <Button fx:id="allReviewsBtn" layoutX="280.0" layoutY="70.0" mnemonicParsing="false" onAction="#switchReviewTab" prefHeight="35.0" prefWidth="120.0" styleClass="nav-btn" stylesheets="@userDashboardDesign.css" text="All Reviews" />
+                  
+                  <!-- Reviews Content Area -->
+                  <ScrollPane fx:id="reviewsScrollPane" layoutX="20.0" layoutY="120.0" prefHeight="480.0" prefWidth="905.0" fitToWidth="true" fitToHeight="true">
+                     <content>
+                        <VBox fx:id="reviewsContainer" prefHeight="480.0" prefWidth="905.0" spacing="10.0" />
+                     </content>
+                  </ScrollPane>
+                  
+                  <!-- Review Statistics -->
+                  <Label layoutX="20.0" layoutY="610.0" text="Review Statistics:">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="totalReviewsLabel" layoutX="150.0" layoutY="610.0" text="Total Reviews: 0" />
+                  <Label fx:id="averageRatingLabel" layoutX="300.0" layoutY="610.0" text="Average Rating: 0.0" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+      
+      <!-- Home Form - User's Bookings -->
+      <AnchorPane fx:id="Home_form" layoutX="249.0" layoutY="51.0" prefHeight="646.0" prefWidth="955.0" visible="false">
+         <children>
+            <AnchorPane layoutX="5.0" layoutY="9.0" prefHeight="627.0" prefWidth="945.0" styleClass="white-bg" stylesheets="@userDashboardDesign.css">
+               <children>
+                  <Label layoutX="20.0" layoutY="20.0" text="My Bookings">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  
+                  <!-- Welcome Message -->
+                  <Label fx:id="welcomeMessageLabel" layoutX="20.0" layoutY="60.0" text="Welcome back! Here are your upcoming and past bookings.">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  
+                  <!-- Bookings Content Area -->
+                  <ScrollPane fx:id="homeBookingsScrollPane" layoutX="20.0" layoutY="90.0" prefHeight="500.0" prefWidth="905.0" fitToWidth="true" fitToHeight="true">
+                     <content>
+                        <VBox fx:id="homeBookingsContainer" prefHeight="500.0" prefWidth="905.0" spacing="15.0" />
+                     </content>
+                  </ScrollPane>
+                  
+                  <!-- Booking Statistics -->
+                  <Label layoutX="20.0" layoutY="600.0" text="Booking Summary:">
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="totalBookingsLabel" layoutX="150.0" layoutY="600.0" text="Total Bookings: 0" />
+                  <Label fx:id="upcomingBookingsLabel" layoutX="300.0" layoutY="600.0" text="Upcoming: 0" />
+                  <Label fx:id="totalSpentLabel" layoutX="450.0" layoutY="600.0" text="Total Spent: $0.00" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+      
+      <!-- Chat Form -->
+      <AnchorPane fx:id="Chat_form" layoutX="249.0" layoutY="51.0" prefHeight="646.0" prefWidth="955.0" visible="false">
+         <children>
+            <AnchorPane layoutX="5.0" layoutY="9.0" prefHeight="627.0" prefWidth="945.0" styleClass="white-bg" stylesheets="@userDashboardDesign.css">
+               <children>
+                  <Label layoutX="20.0" layoutY="20.0" text="Chat">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+                  
+                  <!-- Chat Header -->
+                  <Label fx:id="chatStatusLabel" layoutX="20.0" layoutY="60.0" text="Chat with other users">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  
+                  <!-- Messages Display Area -->
+                  <ScrollPane fx:id="chatScrollPane" layoutX="20.0" layoutY="90.0" prefHeight="450.0" prefWidth="905.0" fitToWidth="true" fitToHeight="true">
+                     <content>
+                        <VBox fx:id="chatMessagesContainer" prefHeight="450.0" prefWidth="905.0" spacing="5.0" />
+                     </content>
+                  </ScrollPane>
+                  
+                  <!-- Message Input Area -->
+                  <AnchorPane layoutX="20.0" layoutY="550.0" prefHeight="60.0" prefWidth="905.0" styleClass="white-bg" stylesheets="@userDashboardDesign.css">
+                     <children>
+                        <TextField fx:id="messageInputField" layoutX="10.0" layoutY="15.0" prefHeight="30.0" prefWidth="750.0" promptText="Type your message here..." onAction="#sendMessage" />
+                        <Button fx:id="sendMessageBtn" layoutX="770.0" layoutY="15.0" mnemonicParsing="false" onAction="#sendMessage" prefHeight="30.0" prefWidth="120.0" styleClass="nav-btn" stylesheets="@userDashboardDesign.css" text="Send" />
+                     </children>
+                  </AnchorPane>
+                  
+                  <!-- Chat Controls -->
+                  <Button fx:id="clearChatBtn" layoutX="20.0" layoutY="620.0" mnemonicParsing="false" onAction="#clearChat" prefHeight="25.0" prefWidth="100.0" styleClass="nav-btn" stylesheets="@userDashboardDesign.css" text="Clear Chat" />
+                  <Button fx:id="refreshChatBtn" layoutX="130.0" layoutY="620.0" mnemonicParsing="false" onAction="#refreshChat" prefHeight="25.0" prefWidth="100.0" styleClass="nav-btn" stylesheets="@userDashboardDesign.css" text="Refresh" />
+                  <Label fx:id="messageCountLabel" layoutX="250.0" layoutY="625.0" text="Messages: 0" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

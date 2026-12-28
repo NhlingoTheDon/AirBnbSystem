@@ -1,0 +1,3 @@
+NB  
+
++ Add host ID to the users table

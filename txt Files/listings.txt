@@ -1,0 +1,11 @@
+1,1,Apartment,100,New York,4,No,images\image_1760288591940_download.jpg
+2,2,House,150,Los Angeles,6,Yes,images\image_1760288580507_57260-768.jpeg
+3,1,Condo,170,Miami,2,No,images\image_1760288624406_images (5).jpg
+4,3,Villa,200,San Francisco,8,No,images\image_1760288504501_images (2).jpg
+5,2,Studio,80,Chicago,2,Yes,images\image_1760288570790_images (4).jpg
+6,2,Studio,80,,2,Yes,
+7,3,Villa,200,,8,No,
+8,1,Apartment,100,,4,No,
+9,2,House,150,,6,Yes,images\image_1760334466355_images (1).jpg
+10,3,Villa,200,,8,No,
+101,11,Guest house,,,Available,2025-10-13

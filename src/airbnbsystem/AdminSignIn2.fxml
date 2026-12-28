@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="512.0" prefWidth="699.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="airbnbsystem.AdminSignInController">
+   <children>
+      <AnchorPane fx:id="signIn_form" layoutX="193.0" prefHeight="512.0" prefWidth="699.0" styleClass="bg-form" stylesheets="@designLogin.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Button fx:id="signIn_close" layoutX="665.0" layoutY="14.0" mnemonicParsing="false" onAction="#siginIn_close" prefHeight="23.0" prefWidth="12.0" styleClass="close" stylesheets="@designLogin.css" text="X">
+               <font>
+                  <Font name="Segoe UI Black" size="9.0" />
+               </font>
+            </Button>
+            <Button fx:id="signIn_minimize" layoutX="643.0" layoutY="14.0" mnemonicParsing="false" onAction="#signIn_minimize" prefHeight="23.0" prefWidth="19.0" styleClass="minimize" stylesheets="@designLogin.css" text="-">
+               <font>
+                  <Font name="Segoe UI Bold" size="9.0" />
+               </font>
+            </Button>
+            <Label layoutX="311.0" layoutY="207.0" text="Sign In">
+               <font>
+                  <Font name="Segoe UI Semibold" size="24.0" />
+               </font>
+            </Label>
+            <TextField fx:id="signIn_username" layoutX="248.0" layoutY="264.0" onAction="#signIn" prefHeight="23.0" prefWidth="202.0" promptText="Username" styleClass="textfield" stylesheets="@designLogin.css" />
+            <PasswordField fx:id="signIn_password" layoutX="248.0" layoutY="319.0" onAction="#signIn" prefHeight="23.0" prefWidth="202.0" promptText="Password" styleClass="textfield" stylesheets="@designLogin.css" />
+            <Button fx:id="signIn_loginBtn" layoutX="309.0" layoutY="381.0" mnemonicParsing="false" onAction="#signIn" onKeyTyped="#signIn" prefHeight="35.0" prefWidth="76.0" styleClass="login-btn" stylesheets="@designLogin.css" text="Login">
+               <font>
+                  <Font name="Segoe UI Semibold" size="16.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

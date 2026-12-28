@@ -1,0 +1,79 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 05 Oct 2025, 16:44:39
+    Author     : Blessing Shabangu
+*/
+
+.bg-form{
+    -fx-background-color: #ff5a5f;
+}
+
+.close{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.close:hover{
+    -fx-background-color: #D3D3D3;
+}
+
+.minimize{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;   
+}
+
+.minimize:hover{
+    -fx-background-color: #D3D3D3;
+}
+
+.textfield{
+    -fx-background-color: transparent;
+    -fx-text-inner-color: #fff;
+    -fx-border-color: #d63333;
+    -fx-border-width: 0px 0px .4px 0px;
+    -fx-text-size: 13px;
+}
+
+.textfield:focused{
+    -fx-border-color: #fb6363;
+    -fx-border-width: 0px 0px 1px 0px;
+}
+
+.login-btn{
+    -fx-background-color: #00a699;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.login-btn:hover{
+    -fx-background-color: linear-gradient(to bottom right, #3862c2, #4284d0);
+}
+
+.signup-btn{
+    -fx-background-color: #00a699;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-font-size:14px;
+    -fx-text-fill: #fff;
+}
+
+.signup-btn:hover{
+    -fx-background-color: linear-gradient(to bottom right, #D18B33, #FFD580);
+ 
+}
+
+.signIn_createAccount{
+    -fx-text-fill: #fff;
+    -fx-cursor: hand;
+
+}
+.signIn_createAccount:hover{
+    -fx-underline: true;
+    -fx-text-fill: #2713c2;
+}
+

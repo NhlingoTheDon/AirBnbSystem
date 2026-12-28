@@ -1,0 +1,12 @@
+1,1,John Smith,5,Amazing apartment with great views! The location was perfect and the host was very responsive.,2025-10-10,Apartment,New York
+2,2,Sarah Johnson,4,Beautiful house with a lovely garden. Very clean and comfortable. Would definitely stay again!,2025-10-07,House,Los Angeles
+3,3,Mike Wilson,5,Perfect condo for a weekend getaway. The amenities were excellent and the location was ideal.,2025-10-04,Condo,Miami
+4,4,Emily Davis,4,Stunning villa with incredible architecture. The pool was amazing and the views were breathtaking.,2025-09-30,Villa,San Francisco
+5,5,David Brown,3,Nice studio apartment, good for short stays. The location was convenient but could be quieter.,2025-09-27,Studio,Chicago
+6,1,Lisa Anderson,5,Second time staying here and it's still perfect! The apartment has everything you need.,2025-09-09,Apartment,New York
+7,2,Tom Miller,4,Great house for families. The kids loved the backyard and the kitchen was well-equipped.,2025-09-05,House,Los Angeles
+8,3,Anna Taylor,5,Excellent condo with modern amenities. The host provided great recommendations for local restaurants.,2025-09-02,Condo,Miami
+9,4,Chris Lee,4,Beautiful villa with amazing views. The architecture is stunning and the location is perfect.,2025-08-28,Villa,San Francisco
+10,5,Maria Garcia,3,Decent studio for the price. Clean and functional, though a bit small for longer stays.,2025-08-23,Studio,Chicago
+11,1,Robert Kim,5,Fantastic apartment! The views of the city are incredible and the host was very helpful.,2025-08-08,Apartment,New York
+12,2,Jennifer White,4,Lovely house with a great atmosphere. Perfect for a relaxing vacation.,2025-08-03,House,Los Angeles

@@ -1,0 +1,171 @@
+.card1{
+-fx-background-color: linear-gradient(to bottom right, #818ce3, #99dc8c);
+-fx-background-radius: 0px 10px 10px 0px;
+
+}
+
+
+
+.card2{
+-fx-background-color: linear-gradient(to bottom right, #f6d365, #fda085);
+-fx-background-radius: 0px 10px 10px 0px;
+}
+
+.card3{
+-fx-background-color: linear-gradient(to bottom right, #3f31bb, #bb0013);
+-fx-background-radius: 0px 10px 10px 0px;
+}
+
+.card:hover{
+
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+
+}
+
+.add-textfield{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #6c6c6c, #00a699);
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-font-size: 12px;
+    -fx-font-family:'Tahoma';
+}
+.add-textfield:hover{
+    -fx-border-color: linear-gradient(to bottom right, #555555, #ff5a5f);
+}
+
+.add-textfield:focused{
+    -fx-border-color: linear-gradient(to bottom right, #575757, #ff5a5f);
+    -fx-border-width: 3px;
+}
+
+.insert-btn{
+    -fx-background-color: #3149a1;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+
+}
+
+.insert-btn:hover{
+    -fx-background-color: #1a2a6c;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+.update-btn{
+    -fx-background-color: #53b94f;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+
+}
+
+.update-btn:hover{
+    -fx-background-color: #2d7a39;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+.delete-btn{
+    -fx-background-color: #c10e14;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+
+}
+
+.delete-btn:hover{
+    -fx-background-color: #7a0a0f;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+.clear-btn{
+    -fx-background-color: #43638b;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+
+}
+.clear-btn:hover{
+    -fx-background-color: #364049;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+.search-textfield{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #6c6c6c, #00a699);
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-font-size: 12px;
+    -fx-font-family:'Tahoma';
+}
+.search-textfield:hover{
+    -fx-border-color: linear-gradient(to bottom right, #555555, #ff5a5f);
+}
+.search-textfield:focused{
+    -fx-border-color: linear-gradient(to bottom right, #575757, #ff5a5f);
+    -fx-border-width: 3px;
+}
+
+.table-view{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #ff5a5f, #00a699);
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom right, #ff5a5f, #00a699);
+    -fx-background-insets: 0 0 0 0;
+    -fx-background-radius: 5px 5px 0 0;
+}
+.table-view .column-header, .table-view .filler{
+    -fx-background-color: transparent;
+    -fx-size: 40px;
+}
+
+.info-card{
+    -fx-border-color: #030303;
+    -fx-border-width: 1;
+}
+
+.label-info{
+    -fx-border-color: #030303;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-font-size: 14px;
+}
+
+.spinner{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #ff5a5f, #00a699);
+    -fx-border-width: 2px;
+}
+
+.book-btn{
+    -fx-background-color: #248319;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+.book-btn:hover{
+    -fx-background-color: #e04e50;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
+
+.reciept-btn{
+    -fx-background-color: #3149a1;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+.reciept-btn:hover{
+    -fx-background-color: #1a2a6c;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 0, 0);
+}
